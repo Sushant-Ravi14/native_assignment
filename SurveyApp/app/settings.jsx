@@ -189,28 +189,7 @@ export default function SettingsScreen() {
           </Pressable>
         </View>
 
-        {/* About Card */}
-        {/* <Text style={styles.sectionHeader}>About Application</Text> */}
-        {/* <View style={styles.aboutCard}>
-          <View style={styles.aboutHeader}>
-            <Ionicons name="code-slash" size={26} color="#2E7D32" />
-            <Text style={styles.aboutTitle}>Smart Field Survey & Inspection App</Text>
-          </View>
-          <Text style={styles.aboutText}>
-            Build using Expo Router Drawer & Bottom Tabs with full access to native APIs (Camera, Location, Contacts, & Clipboard).
-          </Text>
-          <View style={styles.badgesRow}>
-            <View style={styles.versionChip}>
-              <Text style={styles.versionText}>SDK 54.0.35</Text>
-            </View>
-            <View style={styles.versionChip}>
-              <Text style={styles.versionText}>RN 0.81.5</Text>
-            </View>
-            <View style={styles.versionChip}>
-              <Text style={styles.versionText}>Router v6.0</Text>
-            </View>
-          </View>
-        </View> */}
+        
       </ScrollView>
 
       <StudentDetailsModal visible={modalVisible} onClose={() => setModalVisible(false)} />
