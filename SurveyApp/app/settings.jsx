@@ -46,7 +46,7 @@ export default function SettingsScreen() {
         onOpenStudentModal={() => setModalVisible(true)}
       />
 
-      <ScrollView style={styles.content} contentContainerStyle={{ paddingBottom: 40 }} showsVerticalScrollIndicator={false}>
+      <ScrollView style={styles.content} contentContainerStyle={{ paddingBottom: 90 }} showsVerticalScrollIndicator={false}>
         {/* Survey & Field Preferences */}
         <Text style={styles.sectionHeader}>Survey & Field Configuration</Text>
         <View style={styles.card}>

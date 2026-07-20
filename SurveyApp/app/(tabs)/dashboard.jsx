@@ -95,7 +95,7 @@ export default function DashboardScreen() {
 
       <ScrollView
         style={styles.content}
-        contentContainerStyle={{ paddingBottom: 40 }}
+        contentContainerStyle={{ paddingBottom: 110 }}
         showsVerticalScrollIndicator={false}
       >
         {/* Today's Survey Count Card */}
@@ -103,7 +103,7 @@ export default function DashboardScreen() {
           <View style={styles.countLeft}>
             <View style={styles.countIconRow}>
               <View style={styles.calendarIcon}>
-                <Ionicons name="calendar" size={18} color="#2E7D32" />
+                <Ionicons name="calendar" size={18} color="#4CAF50" />
               </View>
               <Text style={styles.countLabel}>Today's Survey Count</Text>
             </View>
@@ -118,7 +118,7 @@ export default function DashboardScreen() {
           <QuickActionCard
             title="New Survey"
             icon="add-circle-outline"
-            iconColor="#2E7D32"
+            iconColor="#4CAF50"
             onPress={() => router.push("/(tabs)/new_survey")}
           />
           <QuickActionCard

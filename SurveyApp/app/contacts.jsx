@@ -214,7 +214,7 @@ export default function ContactsScreen() {
             data={filteredContacts}
             keyExtractor={(item, index) => (item.id ? item.id.toString() : index.toString())}
             renderItem={renderItem}
-            contentContainerStyle={{ paddingBottom: 40 }}
+            contentContainerStyle={{ paddingBottom: 90 }}
             showsVerticalScrollIndicator={false}
             refreshControl={
               <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#2E7D32" />

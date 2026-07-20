@@ -109,7 +109,7 @@ export default function LocationScreen() {
         onOpenStudentModal={() => setModalVisible(true)}
       />
 
-      <ScrollView style={styles.content} contentContainerStyle={{ paddingBottom: 40 }} showsVerticalScrollIndicator={false}>
+      <ScrollView style={styles.content} contentContainerStyle={{ paddingBottom: 90 }} showsVerticalScrollIndicator={false}>
         {/* Status Banner */}
         <View style={styles.statusBanner}>
           <View style={styles.statusChip}>

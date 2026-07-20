@@ -32,7 +32,7 @@ export default function ProfileScreen() {
         onOpenStudentModal={() => setModalVisible(true)}
       />
 
-      <ScrollView style={styles.content} contentContainerStyle={{ paddingBottom: 40 }} showsVerticalScrollIndicator={false}>
+      <ScrollView style={styles.content} contentContainerStyle={{ paddingBottom: 110 }} showsVerticalScrollIndicator={false}>
         {/* Profile Banner */}
         <View style={styles.bannerCard}>
           <View style={styles.avatarBox}>
@@ -40,7 +40,7 @@ export default function ProfileScreen() {
           </View>
           <View style={styles.bannerInfo}>
             <View style={styles.nameRow}>
-              <Text style={styles.studentName}>Sushant Ravi</Text>
+              <Text style={styles.studentName} numberOfLines={1}>Sushant Ravi</Text>
               <View style={styles.statusBadge}>
                 <Text style={styles.statusText}>Verified</Text>
               </View>
@@ -58,7 +58,7 @@ export default function ProfileScreen() {
         <View style={styles.statsRow}>
           {stats.map((item, index) => (
             <View key={index} style={styles.statCard}>
-              <Text style={styles.statValue}>{item.value}</Text>
+              <Text style={styles.statValue} numberOfLines={1}>{item.value}</Text>
               <Text style={styles.statLabel}>{item.label}</Text>
             </View>
           ))}
@@ -178,16 +178,19 @@ const styles = StyleSheet.create({
   },
   bannerInfo: {
     flex: 1,
+    flexShrink: 1,
   },
   nameRow: {
     flexDirection: "row",
     alignItems: "center",
     gap: 8,
+    flexWrap: "wrap",
   },
   studentName: {
     fontSize: 20,
     fontWeight: "900",
     color: "#F8FAFC",
+    flexShrink: 1,
   },
   statusBadge: {
     backgroundColor: "rgba(46, 125, 50, 0.2)",
@@ -219,15 +222,18 @@ const styles = StyleSheet.create({
   },
   statsRow: {
     flexDirection: "row",
+    flexWrap: "wrap",
     justifyContent: "space-between",
     gap: 12,
     marginBottom: 24,
   },
   statCard: {
-    flex: 1,
+    width: "47%",
+    minWidth: 130,
     backgroundColor: "#1E293B",
     borderRadius: 16,
     paddingVertical: 16,
+    paddingHorizontal: 8,
     alignItems: "center",
     borderWidth: 1,
     borderColor: "#334155",
@@ -247,6 +253,7 @@ const styles = StyleSheet.create({
     fontWeight: "600",
     color: "#94A3B8",
     marginTop: 4,
+    textAlign: "center",
   },
   sectionTitle: {
     fontSize: 16,

@@ -2,8 +2,13 @@ import React from "react";
 import { Tabs } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import { Platform } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 export default function TabLayout() {
+  const insets = useSafeAreaInsets();
+  const bottomInset = Math.max(insets.bottom, Platform.OS === "ios" ? 20 : 12);
+  const tabHeight = 58 + bottomInset;
+
   return (
     <Tabs
       screenOptions={{
@@ -14,18 +19,23 @@ export default function TabLayout() {
           backgroundColor: "#1E293B",
           borderTopWidth: 1,
           borderTopColor: "#334155",
-          height: Platform.OS === "ios" ? 88 : 68,
-          paddingBottom: Platform.OS === "ios" ? 28 : 12,
-          paddingTop: 10,
+          height: tabHeight,
+          paddingBottom: bottomInset - 4,
+          paddingTop: 8,
           shadowColor: "#000",
           shadowOffset: { width: 0, height: -2 },
           shadowOpacity: 0.2,
           shadowRadius: 8,
           elevation: 8,
         },
+        tabBarItemStyle: {
+          justifyContent: "center",
+          alignItems: "center",
+        },
         tabBarLabelStyle: {
-          fontSize: 12,
+          fontSize: 11,
           fontWeight: "700",
+          marginTop: 2,
         },
       }}
     >

@@ -70,11 +70,11 @@ export default function CreateSurveyScreen() {
 
       <ScrollView
         style={styles.content}
-        contentContainerStyle={{ paddingBottom: 50 }}
+        contentContainerStyle={{ paddingBottom: 110 }}
         showsVerticalScrollIndicator={false}
       >
         <View style={styles.introCard}>
-          <Ionicons name="clipboard-outline" size={24} color="#2E7D32" />
+          <Ionicons name="clipboard-outline" size={24} color="#4CAF50" />
           <View style={styles.introTextBox}>
             <Text style={styles.introTitle}>Field Survey Registration</Text>
             <Text style={styles.introSub}>

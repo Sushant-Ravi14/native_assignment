@@ -6,7 +6,7 @@ export default function QuickActionCard({
   title,
   subtitle,
   icon = "grid-outline",
-  iconColor = "#2E7D32",
+  iconColor = "#4CAF50",
   badgeText,
   onPress,
 }) {

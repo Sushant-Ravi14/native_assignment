@@ -182,7 +182,7 @@ export default function SurveyHistoryScreen() {
           <FlatList
             data={filteredSurveys}
             keyExtractor={(item) => item.id}
-            contentContainerStyle={{ paddingBottom: 40 }}
+            contentContainerStyle={{ paddingBottom: 110 }}
             showsVerticalScrollIndicator={false}
             renderItem={({ item }) => (
               <SurveySummaryCard
